@@ -2,8 +2,37 @@
 
 Notes and practical examples from a 21-day Software QA learning plan.
 
-## Table of contents
+## 21-Day Software QA Roadmap
 
-| Day | Topic |
-| --- | --- |
-| 01 | [Software Testing Fundamentals](daily-logs/Day-01-QA-Fundamentals.md) |
+Start with Day 1 and work through the lessons in order. Each day's notes will be linked here when they're ready.
+
+| Week | Day | Topic |
+| --- | --- | --- |
+| Week 1 · Manual Testing Foundations | 1 | [What is Testing, Bugs & SDLC](daily-logs/Day-01-QA-Fundamentals.md) |
+| | 2 | STLC & Testing Levels (Unit, Integration, System, UAT) |
+| | 3 | Functional vs. Non-Functional Testing & Test Design Techniques |
+| | 4 | Writing Effective Test Scenarios & Test Cases |
+| | 5 | Defect Life Cycle, Severity vs. Priority & Bug Reporting |
+| | 6 | Agile/Scrum for QA, Smoke vs. Sanity & Regression Testing |
+| | 7 | Week 1 Hands-On Mini Project & Mock Interview |
+| Week 2 · API Testing with Postman & SQL for QA | 8 | How Web & APIs Work (HTTP Methods, Status Codes, JSON) |
+| | 9 | Postman Basics & Testing GET/POST/PUT/DELETE Requests |
+| | 10 | Postman Collections, Environments & Basic JavaScript Assertions |
+| | 11 | SQL Basics for QA (SELECT, WHERE, ORDER BY, Aggregate Functions) |
+| | 12 | SQL Joins & Subqueries for Database Verification |
+| | 13 | End-to-End API + Database Testing Practice |
+| | 14 | Week 2 Hands-On Mini Project & Interview Q&A |
+| Week 3 · Automation Basics & Job Readiness | 15 | Intro to Automation & Locators (ID, Name, CSS Selector, XPath) |
+| | 16 | Selenium WebDriver Basics with Java |
+| | 17 | Handling Forms, Alerts, Dropdowns & Waits in Selenium |
+| | 18 | TestNG Basics & Building a Simple Page Object Model (POM) |
+| | 19 | Git/GitHub Workflow for QA & CI/CD Overview |
+| | 20 | QA Resume, LinkedIn & Portfolio Walkthrough Prep |
+| | 21 | Final Capstone Project & Full Mock QA Interview |
+
+## Mentor workflow for Days 2–21
+
+1. Teach the concept from scratch in simple words, then introduce the technical terms.
+2. Give a free practice website or a hands-on task with step-by-step instructions.
+3. Ask one quick check-in question in chat to check understanding.
+4. Save the clean lesson notes in `daily-logs/`, link them in this roadmap, and commit and push both updates to GitHub.
