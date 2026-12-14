@@ -13,7 +13,7 @@ On Day 2, **system testing** told you that you were checking the assembled app. 
 
 ## 2. How do you choose what to try?
 
-Imagine a store offers a coupon for orders of **₹500 or more**. Instead of trying every possible total, you can choose values that check different parts of the rule. These ways of picking useful checks are called **test design techniques**.
+Imagine a store offers a coupon for orders of **₹500 or more**. You can choose a few values that check different parts of the rule. These ways of picking useful checks are called **test design techniques**.
 
 | Technique | How to use it | Example |
 | --- | --- | --- |
@@ -22,6 +22,15 @@ Imagine a store offers a coupon for orders of **₹500 or more**. Instead of try
 | **Decision table testing** | List combinations of conditions and what should happen for each one. | If the coupon must also be unexpired, check the four combinations of eligible or ineligible order totals and expired or unexpired coupons. Only an eligible total with an unexpired coupon should receive the discount. |
 | **State transition testing** | Check how an action moves the app from one situation to another. | Start with an empty cart, add an item, then remove it. Check that the cart returns to empty. |
 
+Here is the coupon rule as a decision table. Each row gives you one check to run.
+
+| Order total | Coupon | Expected result |
+| --- | --- | --- |
+| Below ₹500 | Valid | No discount |
+| Below ₹500 | Expired | No discount |
+| ₹500 or more | Valid | Apply the discount |
+| ₹500 or more | Expired | No discount |
+
 Each example uses a stated rule to decide what should happen. If the rule is unclear, write down what you saw and ask for clarification before calling it a bug. [ISTQB test design techniques](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=39)
 
 ## 3. Hands-on practice with Swag Labs
@@ -29,8 +38,8 @@ Each example uses a stated rule to decide what should happen. If the rule is unc
 1. Open the free [Swag Labs demo](https://www.saucedemo.com/) and sign in with `standard_user` and `secret_sauce`.
 2. Start with an empty cart. Add one product, open the cart, and click **Checkout**.
 3. Leave **First Name** blank. Enter `Test` for **Last Name** and `12345` for **Zip/Postal Code**. Click **Continue**. Record whether the form stays open and copy the error message you see.
-4. Repeat with `A` and then `Al` as the first name, keeping the other fields the same. If the overview opens, return to the cart and reopen checkout before the next run. Use the exercise rule that a first name needs at least one character.
-5. Fill in the last two columns below. While the error is visible, also note where it appears and whether it helps you identify which field to fix. That observation is your usability check.
+4. Repeat with `A` and then `Al` as the first name, keeping the other fields the same. If the overview opens, click the cart icon, click **Checkout** again, and re-enter the practice details before the next run. Use the exercise rule that a first name needs at least one character.
+5. Fill in the last two columns below. Mark **Pass** if what happened matches what you expected, or **Fail** if it differs. While the error is visible, also note where it appears and whether it helps you identify which field to fix. That observation is your usability check.
 
 | Input | Expected Result | Actual Result | Status |
 | --- | --- | --- | --- |
