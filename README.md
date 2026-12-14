@@ -9,7 +9,7 @@ Start with Day 1 and work through the lessons in order. Each day's notes will be
 | Week | Day | Topic |
 | --- | --- | --- |
 | Week 1 · Manual Testing Foundations | 1 | [What is Testing, Bugs & SDLC](daily-logs/Day-01-QA-Fundamentals.md) |
-| | 2 | STLC & Testing Levels (Unit, Integration, System, UAT) |
+| | 2 | [STLC & Testing Levels (Unit, Integration, System, UAT)](daily-logs/Day-02-STLC-and-Testing-Levels.md) |
 | | 3 | Functional vs. Non-Functional Testing & Test Design Techniques |
 | | 4 | Writing Effective Test Scenarios & Test Cases |
 | | 5 | Defect Life Cycle, Severity vs. Priority & Bug Reporting |
