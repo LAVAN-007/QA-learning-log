@@ -14,7 +14,7 @@ Start with Day 1 and work through the lessons in order. Each day's notes will be
 | | 4 | [Writing Effective Test Scenarios & Test Cases](daily-logs/Day-04-Test-Scenarios-and-Test-Cases.md) |
 | | 5 | [Defect Life Cycle, Severity vs. Priority & Bug Reporting](daily-logs/Day-05-Defect-Life-Cycle-and-Bug-Reporting.md) |
 | | 6 | [Agile/Scrum for QA, Smoke vs. Sanity & Regression Testing](daily-logs/Day-06-Agile-Scrum-and-Regression-Testing.md) |
-| | 7 | Week 1 Hands-On Mini Project & Mock Interview |
+| | 7 | [Week 1 Hands-On Mini Project & Mock Interview](daily-logs/Day-07-Manual-QA-Mini-Project-and-Mock-Interview.md) |
 | Week 2 · API Testing with Postman & SQL for QA | 8 | How Web & APIs Work (HTTP Methods, Status Codes, JSON) |
 | | 9 | Postman Basics & Testing GET/POST/PUT/DELETE Requests |
 | | 10 | Postman Collections, Environments & Basic JavaScript Assertions |
