@@ -18,7 +18,7 @@ Start with Day 1 and work through the lessons in order. Each day's notes will be
 | Week 2 · API Testing with Postman & SQL for QA | 8 | [How Web & APIs Work (HTTP Methods, Status Codes, JSON)](daily-logs/Day-08-Web-APIs-HTTP-and-JSON.md) |
 | | 9 | [Postman Basics & Testing GET/POST/PUT/DELETE Requests](daily-logs/Day-09-Postman-Basics-and-HTTP-Requests.md) |
 | | 10 | [Postman Collections, Environments & Basic JavaScript Assertions](daily-logs/Day-10-Postman-Collections-Environments-and-Assertions.md) |
-| | 11 | SQL Basics for QA (SELECT, WHERE, ORDER BY, Aggregate Functions) |
+| | 11 | [SQL Basics for QA (SELECT, WHERE, ORDER BY, Aggregate Functions)](daily-logs/Day-11-SQL-Basics-for-QA.md) |
 | | 12 | SQL Joins & Subqueries for Database Verification |
 | | 13 | End-to-End API + Database Testing Practice |
 | | 14 | Week 2 Hands-On Mini Project & Interview Q&A |
